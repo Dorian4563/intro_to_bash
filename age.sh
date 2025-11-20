@@ -9,6 +9,6 @@ echo "the name is boy"
 elif [[ $age -gt 40 ]]; then
 echo "is a father"
 else
-echo " $name is old "
+echo " $name is parent "
 fi
 
